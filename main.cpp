@@ -60,7 +60,18 @@ bool anyAlive(const vector<Entity>& enemies) {
     return false;
 }
 
-int main() {
+class Game {
+public:
+    void run() {
+        while (running) {
+            draw(map, enemies, player);
+            if (isOver(player, enemies)) break;
+            playerTurn(player, enemies, map);
+            if (running) enemiesTurn(enemies,player,map);
+        }
+    }
+
+private:
     vector<string> map = {
         "##########",
         "#...#....#",
@@ -68,16 +79,18 @@ int main() {
         "#........#",
         "##########"
     };
-    const int height = map.size();
-    const int width = map[0].size();
     Entity player{"Hero", '@', 2,2, 20};
     vector<Entity> enemies = {
         {"Goblin", 'g', 7, 1, 5},
         {"Rat", 'r', 5, 3, 2},
         {"Orc", 'O', 8, 3, 8}
     };
-    while(true){
+    bool running = true;
+
+    void draw(const vector<string>& map, vector<Entity>& enemies, Entity& player) {
         Entity *target;
+        const int height = map.size();
+        const int width = map[0].size();
         for (int y=0;y<height;y++) {
             for (int x=0;x<width;x++) {
                 target = enemyAt(enemies,x,y);
@@ -95,25 +108,32 @@ int main() {
                 cout<<e.name<<"'s health is: "<<e.hp<<endl;
             }
         }
-
-        if (player.isAlive()) {
+    }
+    bool isOver(Entity& player, const vector<Entity>& enemies) {
+        if (!player.isAlive()) {
             cout<<"YOU DIED!"<<endl;
-            return 0;
+            return true;
         }
         if (!anyAlive(enemies)) {
             cout<<"YOU WON!"<<endl;
-            return 0;
+            return true;
         }
-
+        return false;
+    }
+    void playerTurn(Entity& player, vector<Entity>& enemies, const vector<string>& map) {
+        Entity* target;
         char cmd;
         int newX=player.x,newY=player.y;
-        if (!(cin>>cmd)) break;
+        if (!(cin>>cmd)) {
+            running = false;
+            return;
+        };
         switch (cmd) {
             case 'w': newY--; break;
             case 's': newY++; break;
             case 'd': newX++; break;
             case 'a': newX--; break;
-            case 'q': return 0;
+            case 'q': running=false; return ;
         }
         target = enemyAt(enemies,newX,newY);
         if (target!=nullptr) {
@@ -123,12 +143,18 @@ int main() {
             player.x=newX;
             player.y=newY;
         }
-
+    }
+    void enemiesTurn(vector <Entity>& enemies, Entity& player, vector<string>& map) {
         for (Entity& e : enemies) {
             if (e.isAlive()) {
                 enemyTurn(e,player,enemies,map);
             }
         }
     }
+};
+
+int main() {
+    Game game;
+    game.run();
     return 0;
 }
