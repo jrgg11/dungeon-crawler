@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#include <cmath>
 using namespace std;
 
 struct Entity {
@@ -23,6 +24,35 @@ struct Entity {
     }
 };
 
+Entity* enemyAt(vector<Entity>& enemies, int x, int y) {
+    for (Entity& e : enemies) {
+        if (e.isAt(x,y) && e.isAlive()) {
+            return &e;
+        }
+    }
+    return nullptr;
+}
+
+void enemyTurn(Entity& e, Entity& player, vector<Entity>& enemies, const vector<string>& map) {
+    int dx = 0, dy = 0;
+    int distX = player.x-e.x, distY = player.y-e.y;
+    if (abs(distX)>abs(distY)) {
+        if (distX<0)dx=-1;
+        else dx=1;
+    }
+    else {
+        if (distY<0)dy=-1;
+        else dy=1;
+    }
+
+    int newX = e.x + dx, newY = e.y + dy;
+    if (player.isAt(newX, newY)) player.takeDamage(1);
+    else if (map[newY][newX] != '#' && enemyAt(enemies, newX, newY) == nullptr) {
+        e.x = newX;
+        e.y = newY;
+    }
+}
+
 int main() {
     vector<string> map = {
         "##########",
@@ -34,20 +64,30 @@ int main() {
     const int height = map.size();
     const int width = map[0].size();
     Entity player{"Hero", '@', 2,2, 20};
-    Entity goblin{"Goblin", 'g', 7, 1, 5};
+    vector<Entity> enemies = {
+        {"Goblin", 'g', 7, 1, 5},
+        {"Rat", 'r', 5, 3, 2},
+        {"Orc", 'O', 8, 3, 8}
+    };
     while(true){
+        Entity *target;
         for (int y=0;y<height;y++) {
             for (int x=0;x<width;x++) {
+                target = enemyAt(enemies,x,y);
                 if (player.isAt(x,y))
                     cout<<player.symbol;
-                else if (goblin.isAlive() && goblin.isAt(x,y))
-                    cout<<goblin.symbol;
+                else if (target!=nullptr)
+                    cout<<target->symbol;
                 else cout<<map[y][x];
             }
             cout<<endl;
         }
         cout<<player.name<<"'s health is: "<<player.hp<<endl;
-        cout<<goblin.name<<"'s health is: "<<goblin.hp<<endl;
+        for (const Entity& e : enemies) {
+            if (e.isAlive()) {
+                cout<<e.name<<"'s health is: "<<e.hp<<endl;
+            }
+        }
         char cmd;
         int newX=player.x,newY=player.y;
         if (!(cin>>cmd)) break;
@@ -58,13 +98,19 @@ int main() {
             case 'a': newX--; break;
             case 'q': return 0;
         }
-        if (goblin.isAlive() && goblin.isAt(newX,newY)) {
-            goblin.takeDamage(2);
-            if (goblin.isAlive()) player.takeDamage(1);
+        target = enemyAt(enemies,newX,newY);
+        if (target!=nullptr) {
+            target->takeDamage(2);
         }
         else if (map[newY][newX]!='#') {
             player.x=newX;
             player.y=newY;
+        }
+
+        for (Entity& e : enemies) {
+            if (e.isAlive()) {
+                enemyTurn(e,player,enemies,map);
+            }
         }
     }
     return 0;

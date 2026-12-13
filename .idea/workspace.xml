@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="dungeon_crawler" targetName="dungeon_crawler" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5a97fcba-faff-4779-aa3d-0a0ccfc8095d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/main.cpp" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jrgg11&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:jrgg11/dungeon-crawler.git&quot;,
+    &quot;accountId&quot;: &quot;beb23f71-2718-458b-97c0-8a750cf8d8b7&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000031036109858" />
+      <entry key="S5" value="1.010959037495287" />
+      <entry key="S10" value="1.1778847003937103" />
+      <entry key="S30" value="2.164733337265715" />
+      <entry key="S60" value="2.868248271596988" />
+      <entry key="M2" value="3.3671077997599816" />
+      <entry key="M5" value="3.728635906183579" />
+      <entry key="M10" value="3.8610893850314896" />
+      <entry key="M15" value="3.9076310954747204" />
+      <entry key="M30" value="4.4347908492230985" />
+      <entry key="H1" value="16.42406839433672" />
+      <entry key="H2" value="69.98005521800111" />
+      <entry key="H4" value="157.57993139948533" />
+      <entry key="D1" value="316.19734756287437" />
+      <entry key="W1" value="356.7428972204804" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.7162752539048686E-10" />
+      <entry key="MS500" value="0.01114082591690735" />
+      <entry key="S2" value="0.32488476561386" />
+      <entry key="S5" value="0.6378106090358716" />
+      <entry key="S10" value="0.7986304583697466" />
+      <entry key="S30" value="0.9277877267159395" />
+      <entry key="S60" value="0.9632173828975158" />
+      <entry key="M2" value="0.9814363875960153" />
+      <entry key="M5" value="0.9925327876880934" />
+      <entry key="M10" value="0.9962595596535309" />
+      <entry key="M15" value="0.9975734695126182" />
+      <entry key="M30" value="1.0331175630843492" />
+      <entry key="H1" value="1.8582352002236526" />
+      <entry key="H2" value="5.469713035774067" />
+      <entry key="H4" value="11.315714345526608" />
+      <entry key="D1" value="21.83748638352132" />
+      <entry key="W1" value="24.520068408982265" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.3660214239864077" />
+      <entry key="MS500" value="0.8189647953172251" />
+      <entry key="S2" value="1.1315446422144462" />
+      <entry key="S5" value="1.4937339929834632" />
+      <entry key="S10" value="1.863945564816971" />
+      <entry key="S30" value="3.021105599664212" />
+      <entry key="S60" value="3.7847566613210617" />
+      <entry key="M2" value="4.321340861261626" />
+      <entry key="M5" value="4.709176995622391" />
+      <entry key="M10" value="4.851150075416693" />
+      <entry key="M15" value="4.9010245793573715" />
+      <entry key="M30" value="5.465605044406611" />
+      <entry key="H1" value="18.278919134119466" />
+      <entry key="H2" value="75.4432175150959" />
+      <entry key="H4" value="168.88844206804458" />
+      <entry key="D1" value="338.0324556019185" />
+      <entry key="W1" value="381.2625829838113" />
+    </decayedShown>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="3.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NNirYVT2PxbUy8NyQ1P4aQ7Oig" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "CMake Application.dungeon_crawler.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="dungeon_crawler" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dungeon_crawler" TARGET_NAME="dungeon_crawler" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="dungeon_crawler" RUN_TARGET_NAME="dungeon_crawler">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.dungeon_crawler&quot;,
+        &quot;cmake&quot;: null
+      },
+      &quot;second&quot;: &quot;8afa2250-af72-49d0-84d9-9a5a41846d1d&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.dungeon_crawler&quot;,
+        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug&quot;
+      },
+      &quot;second&quot;: &quot;8afa2250-af72-49d0-84d9-9a5a41846d1d&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 9
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5a97fcba-faff-4779-aa3d-0a0ccfc8095d" name="Changes" comment="" />
+      <created>1797094128695</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797094128695</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+</project>
