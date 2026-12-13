@@ -53,6 +53,13 @@ void enemyTurn(Entity& e, Entity& player, vector<Entity>& enemies, const vector<
     }
 }
 
+bool anyAlive(const vector<Entity>& enemies) {
+    for (const Entity& e : enemies) {
+        if (e.isAlive()) return true;
+    }
+    return false;
+}
+
 int main() {
     vector<string> map = {
         "##########",
@@ -88,6 +95,16 @@ int main() {
                 cout<<e.name<<"'s health is: "<<e.hp<<endl;
             }
         }
+
+        if (player.isAlive()) {
+            cout<<"YOU DIED!"<<endl;
+            return 0;
+        }
+        if (!anyAlive(enemies)) {
+            cout<<"YOU WON!"<<endl;
+            return 0;
+        }
+
         char cmd;
         int newX=player.x,newY=player.y;
         if (!(cin>>cmd)) break;
