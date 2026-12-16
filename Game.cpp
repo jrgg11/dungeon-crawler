@@ -3,12 +3,66 @@
 #include <cmath>
 using namespace std;
 
+const vector<vector<string>> levels = {
+    {
+        "##########",
+        "#+..#..g.#",
+        "#.@.#....#",
+        "#....r..O#",
+        "##########"
+    },
+    {
+        "##############",
+        "#@....#....g.#",
+        "#.....#..O...#",
+        "#..r.....#####",
+        "#.....#....+.#",
+        "#..+..#..r...#",
+        "##############"
+    }
+};
+
+Game::Game() {
+    loadLevel(0);
+}
+
+void Game::loadLevel(int n) {
+    level = n;
+    map = levels[n];
+    enemies.clear();
+    const int height = map.size();
+    const int width = map[0].size();
+    for (int y=0; y<height; y++) {
+        for (int x=0; x<width; x++) {
+            char c = map[y][x];
+            if (c == '@') {
+                player.x = x;
+                player.y = y;
+                map[y][x]='.';
+            }
+            else if (c == 'g') {
+                enemies.push_back({"Goblin", 'g', x, y, 5});
+                map[y][x]='.';
+            }
+            else if (c == 'r') {
+                enemies.push_back({"Rat", 'r', x, y, 2});
+                map[y][x]='.';
+            }
+            else if (c == 'O') {
+                enemies.push_back({"Orc", 'O', x, y, 8});
+                map[y][x]='.';
+            }
+        }
+    }
+}
+
 void Game::run() {
     while (running) {
         draw();
         if (isOver()) break;
         playerTurn();
         if (running) enemiesTurn();
+        if (!anyAlive() && level + 1 < (int)levels.size()) loadLevel(level + 1);
     }
 }
 

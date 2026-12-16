@@ -5,22 +5,17 @@
 
 class Game {
 public:
+    Game();
     void run();
 
 private:
-    std::vector<std::string> map = {
-        "##########",
-        "#+..#....#",
-        "#...#....#",
-        "#........#",
-        "##########"
-    };
+    std::vector<std::string> map;
     Entity player{"Hero", '@', 2,2, 20};
-    std::vector<Entity> enemies = {
-        {"Goblin", 'g', 7, 1, 5},
-        {"Rat", 'r', 5, 3, 2},
-        {"Orc", 'O', 8, 3, 8}
-    };
+    std::vector<Entity> enemies;
+    int level=0;
+
+    void loadLevel(int n);
+
     bool running = true;
 
     void draw();
